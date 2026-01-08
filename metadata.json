@@ -1,0 +1,7 @@
+{
+  "name": "Phoenix Inspect Pro",
+  "description": "A comprehensive monitoring application for inspecting facilities, infrastructure, installations, and equipment in coal mining areas, featuring AI-powered health summaries and detailed maintenance tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
